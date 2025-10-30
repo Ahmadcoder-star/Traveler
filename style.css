@@ -1,0 +1,663 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.subheading {
+  color: #DF6951;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #5E6282;
+}
+
+h2 {
+  font-family: "Volkhov", serif;
+  font-weight: 700;
+  font-size: 3.125rem;
+  color: #080809;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+header {
+  background: url("img/Decore.png") no-repeat;
+  background-position: right top;
+  background-size: 620px auto;
+}
+
+nav {
+  background: transparent !important;
+}
+nav select {
+  border: none !important;
+  outline: none;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  background-color: transparent !important;
+}
+nav select:focus {
+  box-shadow: none !important;
+}
+nav .sign-up {
+  border: 1px solid #080809 !important;
+  transition: all 0.3s ease-in-out;
+}
+nav .sign-up:hover {
+  background: #080809 !important;
+  color: #fff !important;
+}
+nav .navbar-toggler:focus {
+  box-shadow: none !important;
+}
+@media (max-width: 768px) {
+  nav .navbar-collapse {
+    background: #fff !important;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+  }
+}
+
+.hero-section .subheading {
+  color: #DF6951;
+}
+.hero-section h1 {
+  font-family: "Volkhov", serif;
+  font-weight: 700;
+  line-height: 4.813rem;
+  font-size: 4.688rem;
+  color: #080809;
+}
+.hero-section .text-bg {
+  background: url("img/text-bg.png") no-repeat;
+  background-size: contain;
+  background-position: bottom left;
+  overflow: visible;
+}
+.hero-section .description {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.875rem;
+  color: #5E6282;
+}
+.hero-section .hero-img {
+  max-width: 600px;
+  height: auto;
+  z-index: 2;
+}
+@media (max-width: 820px) {
+  .hero-section .hero-img {
+    max-width: 500px;
+    justify-content: flex-start !important;
+  }
+}
+.hero-section .plane-img {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  max-width: 150px;
+  height: auto;
+  animation: fly 4s linear infinite;
+}
+.hero-section .plane-img-1 {
+  position: absolute;
+  top: 70px;
+  right: 0px;
+  max-width: 150px;
+  height: auto;
+  z-index: 1;
+}
+.hero-section .button-div .explore-btn {
+  background: #F1A501;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  color: #fff !important;
+  box-shadow: 0px 25px 50px -19px rgba(241, 165, 1, 0.75);
+}
+.hero-section .button-div .explore-btn:hover {
+  background: rgb(190.2107438017, 130.2272727273, 0.7892561983);
+}
+.hero-section .button-div .play-btn {
+  height: 50px;
+  width: 50px;
+  background: #DF6951 !important;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  box-shadow: 0px 18px 25px 0px rgba(223, 105, 81, 0.5);
+}
+.hero-section .button-div p {
+  font-size: 17px;
+  color: #686D77;
+}
+
+.services-section {
+  padding: 5rem 0;
+  background: url(img/services-bg.png) no-repeat 95% 11%;
+}
+@media (max-width: 768px) {
+  .services-section {
+    background-position: top right;
+  }
+}
+.services-section .custom-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  transition: all 0.4s ease-in-out;
+  background: #fff;
+}
+.services-section .first-card {
+  z-index: 1;
+}
+.services-section .second-card {
+  box-shadow: 0px 25px 80px -62px rgba(0, 0, 0, 0.75);
+  z-index: 4;
+}
+.services-section .service-icon {
+  max-height: 60px;
+}
+.services-section .card-bg {
+  width: 100px;
+  height: 100px;
+  background: url("img/card-bg.png") no-repeat;
+  background-size: cover;
+  top: 249px;
+  left: 300px;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+@media (max-width: 992px) {
+  .services-section .card-bg {
+    top: 244px;
+    left: 370px;
+  }
+}
+@media (max-width: 768px) {
+  .services-section .card-bg {
+    background: none;
+  }
+}
+
+.top-destinations-section {
+  padding: 3rem 0;
+  position: relative;
+}
+.top-destinations-section .costom-col {
+  max-width: 30%;
+}
+@media (max-width: 992px) {
+  .top-destinations-section .costom-col {
+    min-width: 50% !important;
+  }
+}
+@media (max-width: 768px) {
+  .top-destinations-section .costom-col {
+    min-width: 100% !important;
+  }
+}
+.top-destinations-section .card-container {
+  background: url(img/Decore-2.png) no-repeat right center;
+}
+.top-destinations-section .card-container .card-body {
+  max-height: 110px !important;
+}
+@media (max-width: 992px) {
+  .top-destinations-section .card-container {
+    background: none;
+  }
+}
+.top-destinations-section .top-destinations-card {
+  border: none;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: white;
+}
+.top-destinations-section .top-destinations-card:hover {
+  transform: translateY(-5px);
+}
+.top-destinations-section .top-destinations-card .card-img-top {
+  height: 350px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 1.5rem 1.5rem 0 0;
+}
+.top-destinations-section .top-destinations-card .card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 120px;
+}
+.top-destinations-section .top-destinations-card .card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.top-destinations-section .top-destinations-card .destination-title {
+  font-size: 1.125rem;
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+.top-destinations-section .top-destinations-card .price-tag {
+  font-size: 1.125rem;
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+.top-destinations-section .top-destinations-card .trip-details {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+.top-destinations-section .top-destinations-card .trip-details span {
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+
+.booking-steps-section {
+  padding: 3rem 0;
+}
+.booking-steps-section .step-icon {
+  width: 60px !important;
+  height: 45px !important;
+  border-radius: 8px;
+}
+.booking-steps-section .step-icon img {
+  max-width: 20px;
+  height: auto;
+}
+.booking-steps-section .icon-1 {
+  background: #F0BB1F;
+}
+.booking-steps-section .icon-2 {
+  background: #F15A2B;
+}
+.booking-steps-section .icon-3 {
+  background: #006380;
+}
+.booking-steps-section h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #5E6282 !important;
+}
+.booking-steps-section .step-dis {
+  font-family: "Poppins", sans-serif;
+  color: #5E6282 !important;
+}
+.booking-steps-section .booking-card {
+  background-size: cover;
+  border-radius: 24px;
+  max-width: 400px;
+  padding: 1.5rem;
+  border: none;
+  box-shadow: 39px -40px 100px -42px rgba(89, 177, 230, 0.7);
+}
+.booking-steps-section .booking-card .booking-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 24px;
+}
+.booking-steps-section .booking-card .card-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: #080809;
+}
+.booking-steps-section .booking-card .card-text {
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+.booking-steps-section .booking-card .icon {
+  width: 36px;
+  height: 36px;
+  background: #F5F5F5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.booking-steps-section .booking-card .icon img {
+  max-width: 20px;
+  height: auto;
+}
+.booking-steps-section .booking-card .card-body {
+  padding: 16px 0 0 0;
+}
+.booking-steps-section .overlap {
+  background: #fff;
+  border-radius: 24px;
+  top: 276px;
+  right: 0;
+  box-shadow: 0px 20px 50px -30px rgba(0, 0, 0, 0.7);
+}
+.booking-steps-section .overlap .overlap-img {
+  max-height: 50px;
+  max-width: 50px;
+  border-radius: 50%;
+  height: auto;
+}
+.booking-steps-section .overlap .subtitle {
+  font-size: 0.875rem;
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+.booking-steps-section .overlap .overlap-text {
+  font-size: 1.125rem;
+  font-family: "Poppins", sans-serif;
+  color: #080809;
+}
+.booking-steps-section .overlap .progress-text {
+  font-size: 0.875rem;
+  font-family: "Poppins", sans-serif;
+  color: #080809;
+}
+.booking-steps-section .overlap span {
+  color: #8A79DF;
+}
+.booking-steps-section .progress-bar {
+  background-color: #8A79DF;
+}
+
+.brand-images-section {
+  overflow-x: hidden;
+}
+.brand-images-section .brand-img {
+  max-width: 150px;
+  max-height: 100px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+.brand-images-section .owl-stage-outer {
+  overflow: visible !important;
+}
+.brand-images-section .item {
+  background-color: #fff;
+  transition: all 0.3s ease;
+  z-index: 1;
+  border-radius: 10px;
+  position: relative;
+}
+.brand-images-section .item:hover {
+  box-shadow: 0px 20px 65px -40px rgba(0, 0, 0, 0.6);
+  transform: translateY(-4px);
+  z-index: 10;
+}
+
+.subscribe-section .subscribe-form-div {
+  background-color: #F9F7FE !important;
+  border-radius: 110px 15px 15px 15px;
+  padding: 4.5rem 10px;
+  background: url(img/background.svg) no-repeat 20px bottom, url(img/background-1.svg) no-repeat right top;
+  min-height: 407px;
+  background-size: 31%, 18%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center !important;
+  width: 100%;
+}
+.subscribe-section .corner-img {
+  top: 20px;
+  right: 90px;
+  height: 70px;
+  width: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #5E3BE1;
+  z-index: 1;
+}
+.subscribe-section .corner-img img {
+  width: 42px;
+  height: 38px;
+}
+@media (max-width: 992px) {
+  .subscribe-section .corner-img {
+    right: 45px;
+  }
+}
+@media (max-width: 768px) {
+  .subscribe-section .corner-img {
+    right: 0px;
+    top: 12px;
+  }
+}
+.subscribe-section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 4.5rem;
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+}
+.subscribe-section .subscribe-form {
+  max-width: 621px;
+  margin: auto;
+  overflow: hidden;
+}
+.subscribe-section .subscribe-input {
+  border: none;
+  padding: 1rem 50px 1rem 55px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  background: url("img/email.png") no-repeat 24px center !important;
+  background-color: #fff !important;
+  background-size: 18px;
+  border: 1px solid transparent;
+}
+.subscribe-section .subscribe-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+@media (max-width: 768px) {
+  .subscribe-section .subscribe-input {
+    max-width: 400px;
+  }
+}
+.subscribe-section .subscribe-btn {
+  background: #FF7D68;
+  border: none;
+  color: #fff !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem 3rem;
+}
+.subscribe-section .subscribe-btn:hover {
+  background: rgb(255, 81.0927152318, 53);
+}
+
+footer {
+  padding: 3rem 0 1rem 0;
+}
+footer h2 {
+  font-size: 2.75;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+footer h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #080809;
+  margin-bottom: 1.313;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.4rem;
+}
+footer ul li {
+  font-family: "Poppins", sans-serif;
+  color: #5E6282;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+}
+footer ul li:hover {
+  color: #DF6951;
+}
+footer .icon {
+  width: 36px;
+  height: 36px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+  margin-right: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer .icon img {
+  max-width: 20px;
+  height: auto;
+}
+footer .icon:hover {
+  background: conic-gradient(from 180deg at 50% 50%, #E1306C 0%, #833AB4 30%, #833AB4 60%, #515BD4 80%, #FCB045 90%, #FD1D1D 100%);
+  color: #fff;
+}
+footer .description {
+  font-size: 20px;
+  color: #5E6282;
+}
+footer .rights {
+  font-size: 14px;
+  color: #5E6282;
+}
+
+.testimonials-section {
+  margin-bottom: 30px;
+}
+.testimonials-section #carouselExampleIndicators .carousel-indicators {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  top: 80%;
+  justify-content: start;
+  padding: 0;
+  gap: 30px;
+  margin-bottom: 1rem;
+  margin-left: 50px !important;
+}
+.testimonials-section #carouselExampleIndicators .carousel-indicators [data-bs-target] {
+  background-color: #000;
+  border-radius: 50%;
+  height: 10px;
+  width: 10px;
+  margin-top: 50px;
+}
+.testimonials-section #carouselExampleIndicators .carousel-inner {
+  overflow: visible !important;
+  text-align: left !important;
+}
+.testimonials-section #carouselExampleIndicators .carousel-control-prev-icon,
+.testimonials-section #carouselExampleIndicators .carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  display: none;
+}
+.testimonials-section #carouselExampleIndicators h1 {
+  font-size: 3.125rem;
+  font-weight: 700;
+  font-family: "Volkhov", serif;
+}
+.testimonials-section .men-top {
+  position: relative;
+  min-height: 400px;
+  overflow: visible;
+}
+.testimonials-section .men-top .men-card {
+  width: 80%;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 15px;
+  background-color: #fff;
+  border: 2px solid #fff;
+  border: 1px solid #E0E0E0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 0.6s ease;
+}
+@media (max-width: 768px) {
+  .testimonials-section .men-top .men-card {
+    left: 58%;
+  }
+}
+.testimonials-section .men-top .men-card.active {
+  top: 0;
+  z-index: 2;
+  transform: translateX(-50%) translateY(0) scale(1);
+  opacity: 1;
+  box-shadow: 0px 18px 52px -37px rgba(0, 0, 0, 0.75);
+  border: none;
+  left: 42%;
+}
+@media (max-width: 768px) {
+  .testimonials-section .men-top .men-card.active {
+    left: 48%;
+  }
+}
+.testimonials-section .men-top .men-card.below {
+  top: 80px;
+  z-index: 1;
+  transform: translateX(-50%) scale(0.95);
+  opacity: 0.8;
+}
+.testimonials-section .men-top .men-card .men-img {
+  position: absolute;
+  top: -19%;
+  left: 7px;
+  transform: translateX(-50%);
+}
+.testimonials-section .men-top .men-card .men-img img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.testimonials-section .men-top .men-card .gray {
+  color: #5E6282;
+}
+.testimonials-section .men-top .switch-buttons {
+  position: absolute;
+  bottom: 170px;
+  right: 0px;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+.testimonials-section .men-top .switch-buttons button {
+  border: none !important;
+}
+@media (max-width: 768px) {
+  .testimonials-section .men-top .switch-buttons {
+    bottom: 0;
+    right: 160px;
+  }
+}/*# sourceMappingURL=style.css.map */
